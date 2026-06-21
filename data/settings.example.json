@@ -1,0 +1,19 @@
+{
+  "apiKey": "sk-or-v1-your-openrouter-key-here",
+  "model": "openai/gpt-4o-mini-search-preview:free",
+  "level": "beginner",
+  "systemPrompt": "You are an expert educational assistant. Your job is to help students learn effectively by providing clear explanations, creating personalized learning roadmaps, and generating quizzes to test knowledge. Adapt your language and complexity to the student's level.",
+  "models": [
+    { "id": "openai/gpt-4o-mini-search-preview:free", "name": "OpenAI GPT-4o Mini (free)" },
+    { "id": "openai/gpt-4.1-nano:free", "name": "OpenAI GPT-4.1 Nano (free)" },
+    { "id": "meta-llama/llama-4-maverick:free", "name": "Meta Llama 4 Maverick (free)" },
+    { "id": "meta-llama/llama-4-scout:free", "name": "Meta Llama 4 Scout (free)" },
+    { "id": "google/gemma-3-27b-it:free", "name": "Google Gemma 3 27B (free)" },
+    { "id": "deepseek/deepseek-r1:free", "name": "DeepSeek R1 (free)" },
+    { "id": "microsoft/phi-4-reasoning:free", "name": "Microsoft Phi-4 Reasoning (free)" },
+    { "id": "openai/gpt-4o-mini", "name": "OpenAI GPT-4o Mini" },
+    { "id": "openai/gpt-4o", "name": "OpenAI GPT-4o" },
+    { "id": "anthropic/claude-3-5-sonnet", "name": "Anthropic Claude 3.5 Sonnet" },
+    { "id": "google/gemini-pro-1.5", "name": "Google Gemini Pro 1.5" }
+  ]
+}
