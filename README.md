@@ -1,6 +1,6 @@
 # 🎓 Learning AI Assistant
 
-A full-stack AI-powered educational assistant built with **Next.js 15**, **React 19**, and **OpenRouter AI**. Supports personalized learning roadmaps, interactive chat, and AI-generated quizzes.
+A full-stack AI-powered educational assistant built with **Next.js 15**, **React 19**, and **AvalAI**. Supports personalized learning roadmaps, interactive chat, and AI-generated quizzes.
 
 ---
 
