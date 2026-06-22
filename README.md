@@ -38,7 +38,7 @@ Visit [http://localhost:3000](http://localhost:3000)
 
 1. Go to [http://localhost:3000/admin](http://localhost:3000/admin)
 2. Login with **admin / admin**
-3. Paste your [OpenRouter API key](https://openrouter.ai/keys)
+3. Paste your [AvalAI API key](https://openrouter.ai/keys)
 4. Select a model (free models available by default)
 5. Set student level and customize the system prompt
 6. Click **Save Settings**
