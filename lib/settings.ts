@@ -10,6 +10,8 @@ export interface ModelOption {
 
 export interface Settings {
   apiKey: string;
+  githubToken: string;
+  youtubeApiKey: string;
   model: string;
   level: "beginner" | "intermediate" | "advanced";
   systemPrompt: string;
