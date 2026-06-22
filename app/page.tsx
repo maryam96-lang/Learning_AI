@@ -36,7 +36,7 @@ export default function Home() {
         </Link>
       </div>
 
-      <p className="mt-12 text-gray-600 text-sm">Powered by OpenRouter AI</p>
+      <p className="mt-12 text-gray-600 text-sm">Powered by Avval AI</p>
     </main>
   );
 }
