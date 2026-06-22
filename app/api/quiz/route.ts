@@ -33,13 +33,12 @@ Return ONLY a valid JSON array with this exact structure, no extra text:
 
 The "correct" field is the 0-based index of the correct option.`;
 
-  const response = await fetch("https://openrouter.ai/api/v1/chat/completions", {
+  const { AVALAI_BASE_URL } = await import("@/lib/avalai");
+  const response = await fetch(`${AVALAI_BASE_URL}/chat/completions`, {
     method: "POST",
     headers: {
       Authorization: `Bearer ${settings.apiKey}`,
       "Content-Type": "application/json",
-      "HTTP-Referer": "https://learning-ai.app",
-      "X-Title": "Learning AI Assistant",
     },
     body: JSON.stringify({
       model: settings.model,
@@ -57,7 +56,7 @@ The "correct" field is the 0-based index of the correct option.`;
   if (!response.ok) {
     const err = await response.text();
     return NextResponse.json(
-      { error: `OpenRouter error: ${response.status} - ${err}` },
+      { error: `Avval AI error: ${response.status} - ${err}` },
       { status: 500 }
     );
   }
